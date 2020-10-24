@@ -17,6 +17,7 @@
     * [Windows](https://github.com/Hyp-ed/hyped-2021/wiki/Using-the-BBB-on-Windows)
     * [Mac crosscompiler](https://github.com/Hyp-ed/hyped-2021/wiki/Using-the-Mac-crosscompiler-for-the-BBB)
     * [Linux crosscompiler](https://github.com/Hyp-ed/hyped-2021/wiki/Linux-crosscompiler-for-the-BBB)
+    * [HYPED OS for BBB](https://github.com/Hyp-ed/hyped-2021/wiki/HYPED-OS-for-beaglebone)
   * Testing
     * [Set Up and Running Test Suite](https://github.com/Hyp-ed/hyped-2021/wiki/Set-Up-and-Running)
     * [Unit Testing](https://github.com/Hyp-ed/hyped-2021/wiki/Unit-Testing)
@@ -33,7 +34,6 @@
     * [Using the new simulation config system](https://github.com/Hyp-ed/hyped-2021/wiki/Using-the-new-simulation-config-system)
   * [Travis Troubleshooting](https://github.com/Hyp-ed/hyped-2021/wiki/Travis-Troubleshooting)
   * [Install VM on Mac](https://github.com/Hyp-ed/hyped-2021/wiki/Install-VM-on-Mac)
-  * [HYPED OS for Beaglebone](https://github.com/Hyp-ed/hyped-2021/wiki/HYPED-OS-for-beaglebone)
   * [Reinstall MacOS Mojave](https://github.com/Hyp-ed/hyped-2021/wiki/Reinstall-MacOs-Mojave)
   * [Makefiles](https://github.com/Hyp-ed/hyped-2021/wiki/Makefiles)
 * [Knowledge Base](https://github.com/Hyp-ed/hyped-2021/wiki/Knowledge-Base-Home)
