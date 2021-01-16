@@ -4,16 +4,16 @@ A unit test is the smallest possible test for a piece of software; each test onl
 
 ## Creating a Unit Testing File
 
-1. Go to the directory ``` hyped-2021/tst/src/<ModuleYouWishToTest> ```
+1. Go to the directory ``` hyped-2021/test/src/<ModuleYouWishToTest> ```
 2. Create the file ``` <NameOfTest>.test.cpp ```
 3. At the top of this file you must include the google test library header
-4. Now go to ``` Test.files ``` which should be in ``` hyped-2020/tst/src/ ``` and add the name of the file in step 2 with its container under the sources followed by a back slash
+4. Now go to ``` Test.files ``` which should be in ``` hyped-2021/test/src/ ``` and add the name of the file in step 2 with its container under the sources followed by a back slash
 
 #### For Example
 
 If I wished to create a test file for the config in utils then each step would look like:
 
-1. ``` hyped-2021/tst/src/utils ```
+1. ``` hyped-2021/test/src/utils ```
 2. ``` config.test.cpp ```
 3. At the top of ``` config.test.cpp ``` I have ``` #include "gtest/gtest.h" ```(and for mock ``` #include "gmock/gmock.h" ```)
 4. Under ``` SRCS := \ ``` I have ``` utils/config.test.cpp \ ```
