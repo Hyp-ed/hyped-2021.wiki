@@ -4,7 +4,7 @@ A unit test is the smallest possible test for a piece of software; each test onl
 
 ## Creating a Unit Testing File
 
-1. Go to the directory ``` hyped-2020/tst/src/<ModuleYouWishToTest> ```
+1. Go to the directory ``` hyped-2021/tst/src/<ModuleYouWishToTest> ```
 2. Create the file ``` <NameOfTest>.test.cpp ```
 3. At the top of this file you must include the google test library header
 4. Now go to ``` Test.files ``` which should be in ``` hyped-2020/tst/src/ ``` and add the name of the file in step 2 with its container under the sources followed by a back slash
@@ -13,23 +13,23 @@ A unit test is the smallest possible test for a piece of software; each test onl
 
 If I wished to create a test file for the config in utils then each step would look like:
 
-1. ``` hyped-2020/tst/src/utils ```
+1. ``` hyped-2021/tst/src/utils ```
 2. ``` config.test.cpp ```
 3. At the top of ``` config.test.cpp ``` I have ``` #include "gtest/gtest.h" ```(and for mock ``` #include "gmock/gmock.h" ```)
 4. Under ``` SRCS := \ ``` I have ``` utils/config.test.cpp \ ```
 
 ## Running and Excluding Tests
 
-Unit tests should run automatically on commit. To run them manually, run `make testrunner` from root directory.
+Unit tests should run automatically on commit. To run them manually, run `make test` from root directory.
 To exclude tests from being run automatically, append _noci to the end of the test name. 
 e.g. TEST(suite_name, testname_noci) { ... }. (works with TEST_F too)
 
-Calling `make testrunner-all` will call every tests (in test files), including ones ending with _noci.
-Calling `make testrunner-filter GTEST_FILTERS=*_noci` will run only tests ending with _noci.
+Calling `make test-all` will call every tests (in test files), including ones ending with _noci.
+Calling `make test-filter GTEST_FILTERS=*_noci` will run only tests ending with _noci.
 
 GTEST_FILTERS should be set to two `:`-separated lists of test names (including suite name), the lists themselves separated with a `-`. A test will run if it matches at least one of the names in the first list, and matches none of the names in the latter. A `*` can be used as a wildcard to match any string.
 
-e.g. `make testrunner-filter GTEST_FILTERS=*_endswiththis:*contains_this*:InThisSuite.*-*_endswiththat:*contains_that*:InThatSuite.*` runs every test which either: ends with '_endswiththis', contains 'contains_this', or starts with 'InThisSuite.' (which means it is in the test suite, InThisSuite) _as long as_ the test doesn't end with '_endswiththat', _and_ doesn't contain 'contains_that' _and_ doesn't start with 'InThatSuite'.
+e.g. `make test-filter GTEST_FILTERS=*_endswiththis:*contains_this*:InThisSuite.*-*_endswiththat:*contains_that*:InThatSuite.*` runs every test which either: ends with '_endswiththis', contains 'contains_this', or starts with 'InThisSuite.' (which means it is in the test suite, InThisSuite) _as long as_ the test doesn't end with '_endswiththat', _and_ doesn't contain 'contains_that' _and_ doesn't start with 'InThatSuite'.
  
 
 For more information: [Google Test Github Page](https://github.com/google/googletest/blob/master/googletest/docs/advanced.md)
