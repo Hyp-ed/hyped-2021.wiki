@@ -4,15 +4,15 @@ Often when testing a program you will find that there are external dependencies 
 
 ## Creating a mocking file
 
-1. Go to the directory ```hyped-2020/tst/src/<ModuleYouWishToTest>```
+1. Go to the directory ```hyped-2021/test/src/<ModuleYouWishToTest>```
 2. Create the files ```<NameOfTest>.test.cpp``` and ```<NameOfTest>.test.hpp```
-3. At the top of the header file you must include both the google test and google mock librarie
-4. Now go to ```Test.files``` which should be in ```hyped-2020/tst/src/``` and add the name of the .cpp file from step 2 - with its container under the sources - followed by a backslash
+3. At the top of the header file you must include both the google test and google mock library
+4. Now go to ```Test.files``` which should be in ```hyped-2021/test/src/``` and add the name of the .cpp file from step 2 - with its container under the sources - followed by a backslash
 
 #### For Example
 
 If I wished to create a test file for which required mocking the config in utils then each step would look like:
-1. ```hyped-2020/tst/src/utils```
+1. ```hyped-2021/test/src/utils```
 2. ```config.test.cpp``` and ```config.test.hpp```
 3. At the top of ```config.test.hpp``` I have ```#include "test/gtest.h"``` and ```#include "mock/gmock.h"```
 4. Under ```SRCS := \``` I have ```utils/config.test.cpp```
@@ -114,7 +114,7 @@ TEST(nextComp, CallsHypedMachineYear)
 {
   MockHypedMachine hypedMachine;
 
-  EXPECT_CALL(hypedMachine, year(2020));
+  EXPECT_CALL(hypedMachine, year(2021));
 
   CompWinner compWinner(&hypedMachine);
 
