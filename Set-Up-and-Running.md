@@ -23,9 +23,9 @@ Once installed the first time you execute the tests, it will install GTest for y
 
 ## TL;DR
 
-From the base directory of `hyped-2020`;
+From the base directory of `hyped-2021`;
 
-* `make testrunner` will run all tests specified in test/src/Test.files
+* `make test` will run all tests specified in test/src/Test.files
 
 * `make coverage` will run all tests **and** generate a code coverage report
 
@@ -40,6 +40,4 @@ From the base directory of `hyped-2020`;
 
 The HYPED repo is split into two sections; `/src` contains the source code, `/test/src` contains testing code.
 
-To build the test suite, from the root of the repo, run `make testrunner`. This compiles the source code into a library, unpacks and builds the all testing libraries; compiles the test files and runs our test suite.
-
-This will produce a binary `testrunner` in the root directory which runs all tests specified in `/test/src/Test.files`
+To build the test suite, from the root of the repo, run `make test`. This compiles the source code into a library, unpacks and builds all the testing libraries; compiles the test files and runs our test suite.
