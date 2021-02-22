@@ -24,7 +24,7 @@
     * [Mocking](https://github.com/Hyp-ed/hyped-2021/wiki/Mocking)
     * [Static Testing](https://github.com/Hyp-ed/hyped-2021/wiki/static-testing)
     * [Code Coverage](https://github.com/Hyp-ed/hyped-2021/wiki/Code-Coverage)
-    * [Production Tests](https://github.com/Hyp-ed/hyped-2021/wiki/Production-tests)
+    * [Production Tests](https://github.com/Hyp-ed/hyped-2021/wiki/Production-Tests)
   * Sensors
     * [GpioManager: adding digital output devices](https://github.com/Hyp-ed/hyped-2021/wiki/GpioManager:-adding-digital-output-devices)
   * State Machine
