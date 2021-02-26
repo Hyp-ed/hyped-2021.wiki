@@ -21,11 +21,8 @@ If I wished to create a test file for the config in utils then each step would l
 ## Running and Excluding Tests
 
 Unit tests should run automatically on commit. To run them manually, run `make test` from root directory.
-To exclude tests from being run automatically, append _noci to the end of the test name. 
-e.g. TEST(suite_name, testname_noci) { ... }. (works with TEST_F too)
-
-Calling `make test-all` will call every tests (in test files), including ones ending with _noci.
-Calling `make test-filter GTEST_FILTERS=*_noci` will run only tests ending with _noci.
+To exclude tests from running, i.e. labeling a test as a production test , append _prod to the end of the test name. 
+e.g. TEST(suite_name, testname_prod) { ... }. (works with TEST_F too)
 
 GTEST_FILTERS should be set to two `:`-separated lists of test names (including suite name), the lists themselves separated with a `-`. A test will run if it matches at least one of the names in the first list, and matches none of the names in the latter. A `*` can be used as a wildcard to match any string.
 
