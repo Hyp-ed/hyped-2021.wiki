@@ -27,6 +27,10 @@ From the base directory of `hyped-2021`;
 
 * `make test` will run all tests specified in test/src/Test.files
 
+* `make test-essential` will run all tests which aren't labeled as a Production test
+
+* `make test-production` will run all production tests only. View the Production test wiki page for more info
+
 * `make coverage` will run all tests **and** generate a code coverage report
 
   * If not already installed run ```git clone https://github.com/linux-test-project/lcov.git``` outside of HYPED repo. followed by `cd lcov` and `make install`. Consult the Coverage wiki page incase of missing modules errors.
