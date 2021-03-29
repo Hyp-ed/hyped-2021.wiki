@@ -7,7 +7,6 @@ Often when testing a program you will find that there are external dependencies 
 1. Go to the directory ```hyped-2021/test/src/<ModuleYouWishToTest>```
 2. Create the files ```<NameOfTest>.test.cpp``` and ```<NameOfTest>.test.hpp```
 3. At the top of the header file you must include both the google test and google mock library
-4. Now go to ```Test.files``` which should be in ```hyped-2021/test/src/``` and add the name of the .cpp file from step 2 - with its container under the sources - followed by a backslash
 
 #### For Example
 
@@ -15,7 +14,6 @@ If I wished to create a test file for which required mocking the config in utils
 1. ```hyped-2021/test/src/utils```
 2. ```config.test.cpp``` and ```config.test.hpp```
 3. At the top of ```config.test.hpp``` I have ```#include "test/gtest.h"``` and ```#include "mock/gmock.h"```
-4. Under ```SRCS := \``` I have ```utils/config.test.cpp```
 
 ## Mocking Fundamentals
 
