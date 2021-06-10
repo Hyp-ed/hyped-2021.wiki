@@ -155,3 +155,84 @@ More information can be found [here](https://github.com/erlang/otp/wiki/writing-
     ```
 2. Never work on develop. All changes *MUST* be pushed to a separate branch and then merged by opening a PR.
 3. PRs should never be merged without your PM's or the HoS's approval.
+
+## 5 Walkthrough Examples
+
+### 5.1 Managing basic changes
+
+1. Go to GitHub, "Your Repositories and click "New"
+2. Fill out the form and click "Create Repository".
+3. Go to your repository and click the green "Code" button in the top right corner. Copy the link. Make sure you've selected HTTPS.
+4. Launch your terminal and decide where you want to clone your repository. Use `cd` to change your working directory accordingly.
+5. Run the following command: `$ git clone <link_to_repo>`. The output should look something like this: 
+    ```
+    $ git clone https://github.com/miltfra/hyped-git-exercise
+    Cloning into 'hyped-git-exercise'...
+    remote: Enumerating objects: 3, done.
+    remote: Counting objects: 100% (3/3), done.
+    remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+    Receiving objects: 100% (3/3), done.
+    ```
+    You may be asked to enter your GitHub credentials. If so, please do.
+
+6. Change directories into the newly created folder and add some content. This could look something like this:
+
+    ```
+    $ ls
+    README.md
+    $ vim my-code.txt
+    $ ls
+    my-code.txt  README.md
+    ```
+
+   I used the editor [Vim](https://vim.org) to something into `my-code.txt`. Which editor you use is of course not relevant, pick whatever you are comfortable with.
+
+7. You can now add the newly created file to the staging area by using the `git add` command. Of course you can find out which files have changed by using `git status` first. This could look as follows:
+
+    ```
+    $ git status
+    On branch master
+    Your branch is up to date with 'origin/ master'.
+
+    Untracked files:
+      (use "git add <file>..." to include   in what will be committed)
+            my-code.txt
+
+    nothing added to commit but untracked   files present (use "git add" to track)
+    $ git add my-code.txt 
+    ```
+
+8. The file is now added to the changing area. You can now apply all your changes in a single commit by using `git commit`. Remember to write a good commit message. For example:
+
+    ```
+    $ git status
+    On branch master
+    Your branch is up to date with 'origin/master'.
+
+    Changes to be committed:
+    (use "git restore --staged <file>..." to unstage)
+            new file:   my-code.txt
+
+    $ git commit -m "Add my-code.txt"
+    [master 3c467f3] Add my-code.txt
+    1 file changed, 1 insertion(+)
+    create mode 100644 my-code.txt
+    ```
+
+9. Now that the changes have been commited locally, we can push them to the master branch of our repository. Simply run `git push`:
+
+    ```
+    $ git push
+    Enumerating objects: 4, done.
+    Counting objects: 100% (4/4), done.
+    Delta compression using up to 8 threads
+    Compressing objects: 100% (2/2), done.
+    Writing objects: 100% (3/3), 295 bytes | 295.00 KiB/s, done.
+    Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+    remote: This repository moved. Please use the new location:
+    remote:   https://github.com/MiltFra/hyped-git-exercise.git
+    To https://github.com/miltfra/hyped-git-exercise
+    6c41cb2..3c467f3  master -> master
+    ```
+
+Congratulations! You have successfully applied the very basics of git. You can check your online repository to confirm that your file has been added and your commit message is visible.
