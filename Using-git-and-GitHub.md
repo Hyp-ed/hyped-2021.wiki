@@ -1,5 +1,20 @@
 # Using git & GitHub
 
+## Contents
+
+1. [Introduction](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub#1-introduction)
+    - [What is a VCS?](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub#11-what-is-a-version-control-system-vcs)
+    - [What is git and why are we using it?](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub#12-what-is-git-and-why-are-we-using-it)
+    - [What is GitHub and why are we using it?](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub#13-what-is-github-and-why-are-we-using-it)
+2. [Getting started](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub#2-getting-started)
+    - [Installing git](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub#21-installing-git)
+    - [Setting up GitHub](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub#22-setting-up-github)  
+3. [Usage](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub#22-setting-up-github)
+    - [Basic git commands](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub#31-basic-git-commands)
+    - [Best practices & rules](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub#32-best-practices--rules)
+4. [Walkthrough Examples](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub#4-walkthrough-examples)
+    - [Commiting basic changes](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub#41-commiting-basic-changes)
+
 ## 1. Introduction
 
 In this article we will go through everything you need to know to contribute to the HYPED code base using git and GitHub.
@@ -156,9 +171,9 @@ More information can be found [here](https://github.com/erlang/otp/wiki/writing-
 2. Never work on develop. All changes *MUST* be pushed to a separate branch and then merged by opening a PR.
 3. PRs should never be merged without your PM's or the HoS's approval.
 
-## 5 Walkthrough Examples
+## 4 Walkthrough Examples
 
-### 5.1 Managing basic changes
+### 4.1 Commiting basic changes
 
 1. Go to GitHub, "Your Repositories and click "New"
 2. Fill out the form and click "Create Repository".
