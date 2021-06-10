@@ -1,0 +1,157 @@
+# Using git & GitHub
+
+## 1. Introduction
+
+In this article we will go through everything you need to know to contribute to the HYPED code base using git and GitHub.
+
+### 1.1 What is a Version Control System (VCS)?
+
+Version Control Systems are a category of software tools that help a software team
+manage changes to the source code over time. It
+
+- keeps track of every modification made to the code in a special kind of database. If a mistake is made, the developers can go back and compare earlier versions of the code to help fix the mistake while minimizing disruption to all other team members.
+- protects source code from both catastrophe and the casual degradation of human error and unintended consequences.
+- allows several people to work on different parts of the source code while tracking every individual change by each contributor and helping prevent concurrent work from conflicting.
+
+More information can be found [here](https://www.atlassian.com/git/tutorials/what-is-version-control).
+
+
+### 1.2 What is git and why are we using it?
+
+git is a free and open source VCS. It has been tried and tested on virtually all operating systems and a wide selection of tools and documentation is available. Today, it is the undisputed industry standard, which makes it the obvious choice for the Software Team. 
+
+The three most important terms within git are the following:
+
+- *repository*: A git repository contains all the code related to a piece of software and the history of changes. In your local file system a repository corresponds to a folder. If you make changes to the files in the folder, you can then add these changes (more or less) permanently to the history of the repository.
+
+- *commit*: A git commit is the smallest unit of change within a git repository. Of course, a single commit can affect multiple lines of code and even files, but operations like merging and reverting treat a commit as the smallest possible step. Therefore, a single commit should only include a single change at a time. For more information see [3.2 Best practices](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub.md#3.2-best-practices).
+
+- *branch*: A git branch describes a certain state of the code base and the changes that lead there. A repository may contain many different branches at the same time, without the changes made on each affecting one another. To combine the changes of one branch with another, one can *merge* the branches.
+
+Using these, git allows us to develop features independently and then, once they are ready, include them into the software on the `develop` branch.
+
+More information on git can be found [here](https://www.atlassian.com/git/tutorials/what-is-git) and why git should be used can be found [here](https://www.atlassian.com/git/tutorials/why-git).
+
+### 1.3 What is GitHub and why are we using it?
+
+While git by itself is a very powerful tool, it can be a bit tedious to set up a repository by yourself, without any third party assistance. Luckily, there are many sites that do most of that work for you and even add quite a few additional features on top of that. Notable are GitHub, GitLab and Bitbucket. While there are differences between these providers, they all do the same job: provide easy to use repositories and make online collaboration easier.
+
+We will be using GitHub, the website you are on right now. One of the features you will be using extensively is a Pull Request (PR). After creating a branch and diverging from the main code base, you will want to see your changes applied. To do this, you can initiate the merging process by opening a PR from your branch into develop and waiting for others to review your changes. GitHub makes it very easy for others to see what changes you are introducing. This not only makes it easier for project leads to keep track of changes, but also lets developers initiate discussions around their work before integrating it with the rest of the code base.
+
+## 2 Getting started
+
+Now that you understand what git and GitHub are and why we are using them, let's get you up and running with both of them.
+
+### 2.1 Installing git
+
+#### 2.1.1 Linux
+
+To install git, open a terminal. If you don't know how to do this, try pressing `Ctrl + Shift + T`. Essentially all Linux distributions have a `git` package that can be installed through the corresponding package manager. For example, on Debian-based distributions like Ubuntu, you can run
+
+1. Open a terminal. If you don't know how to do this, try `Ctrl + Shift + T`.
+2. Practically all Linux distributions have a package called "git", which you can install using the package manager of your choice. On Debian-based distributions like Ubuntu, for example, you can run 
+
+    ```
+    $ sudo apt update
+    $ sudo apt install git
+    ```
+        
+    to update the package database and install git. 
+        
+3. Verify the installation by running
+
+    ```
+    $ git --version
+    ```
+
+#### 2.1.2 MacOS
+
+The easiest way to install git on MacOS is by using [Homebrew](https://brew.sh).
+
+1. If you don't have Homebrew, please install it now.
+2. Open a terminal, e.g. by pressing `Ctrl + Opt + Shift + T`.
+3. Run the command 
+
+    ```
+    $ brew install git
+    ```
+
+4. Verify the installation worked by running 
+
+    ```
+    $ git --version
+    ```
+
+#### 2.1.3 Windows
+
+1. Download the installer [here](https://gitforwindows.org/).
+2. Run the installer and follow the steps within the setup wizard. You can change the configuration but the defaults should work just fine. Make sure you are installing git bash, too.
+3. Try and run git bash to verify the installation worked as intended.
+
+Alternatively:
+1. Install [Windows Subsystem for Linux (WSL)](https://www.microsoft.com/en-us/p/ubuntu/9nblggh4msv6?activetab=pivot:overviewtab).
+2. Reboot.
+3. Run WSL.
+4. Follow the instructions for Ubuntu.
+
+### 2.2 Setting up GitHub
+
+To work with the Software Team, you don't only need git, but also GitHub.
+
+1. If you don't already have one, create a [GitHub](https://github.com) account. 
+2. In your terminal (git bash/WSL on Windows), run the following commands to make sure your contributions are attirbuted correctly:
+    ```
+    $ git config --global user.name <Your Name>
+    $ git config --global user.email <your@github.email>
+    ```
+    Make sure you are using the same email adress as on your GitHub account.
+
+3. (Optional) To avoid having to enter your GitHub password every time you push to a remote repository, you may want to run the following command:
+
+    ```
+    $ git config --global credential.helper store
+    ```
+
+## 3 Usage
+
+### 3.1 Basic git commands
+
+command     | usage                         | purpose 
+------------|-------------------------------|----------
+add         | `git add <name_of_file>`      | Add a change in the working directory to the staging area.
+branch      | `git branch`                  | Show a list of branches available on the working tree.
+branch      | `git branch name_of_branch` | Create a new branch with all the contents of the current branch.
+checkout    | `git checkout name_of_branch` | Switch to `name_of_branch`
+checkout    | `git checkout -b name_of_branch` | Create a new branch called *name_of_branch* and switch to that branch.
+clone       | `git clone url_of_repository` | Download a repository and its entire version history for the first time.
+commit      | `git commit -m "<descriptive commit message>"` | Save the changes from the staging area into a local commit.
+log         | `git log --all`               | Shows all the commit logs.
+pull        | `git pull`                    | Download and incorporate changes made to the online version of the project, e.g. on GitHub.
+push        | `git push`                    | Upload your local commits; you may need to specify the upstream as indicated by the error message when pushing a locally created branch.
+status      | `git status`                  | Displays the state of the working directory and the staging area.
+
+### 3.2 Best practices & rules
+
+While there are many different ways of using git and GitHub, there are some rules you should follow.
+
+#### Commits
+
+1. Give descriptive short (50-80 characters) commit messages.
+    - If the given character limit cannot be met, you should probably split your changes into more than one commit.
+    - You can use `git diff --cached` to see which changes you are trying to commit.
+    - You can use `git add -p` to select certain parts of the changes that you would like to commit.
+2. If you are changing a specific module/subsystem, you should prefix the message with the appropriate identifier, e.g. "STM: Removed unused headers" for state machine.
+3. Avoid ending the summary with a period.
+4. Avoid generic commit messages like "Some changes", "Minor fixes", ...
+5. Avoid enumerations. If you need to list multiple changes, you're probably violating rule 1.
+
+More information can be found [here](https://github.com/erlang/otp/wiki/writing-good-commit-messages).
+
+#### Branches & PRs
+
+1. Give meaningful branch names. Identifier of module/subsystem will be used followed by the purpose of the branch.
+    ```
+    subsystem-purpose_of_branch
+    ```
+2. Never work on develop. All changes *MUST* be pushed to a separate branch and then merged by opening a PR.
+3. PRs should never be merged without your PM's or the HoS's approval.

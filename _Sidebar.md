@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/Hyp-ed/hyped-2021/wiki)
 * [How to add and edit pages on the wiki](https://github.com/Hyp-ed/hyped-2021/wiki/How-to-add-and-edit-pages-on-the-wiki)
-* Admin Stuff
+* Admin
   * [Our workflow](https://github.com/Hyp-ed/hyped-2021/wiki/Our-workflow)
   * [Using ClickUp](https://github.com/Hyp-ed/hyped-2021/wiki/Using-ClickUp)
   * [Using Slack](https://github.com/Hyp-ed/hyped-2021/wiki/Using-Slack)
@@ -10,7 +10,7 @@
 * Technical Guides
   * Contributing
     * [C++ Style Guide](https://hyp-ed.github.io/styleguide/)
-    * [Git Style](https://github.com/Hyp-ed/hyped-2021/wiki/Git-Style)
+    * [Using git & GitHub](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub)
   * Using the BBB
     * [Linux](https://github.com/Hyp-ed/hyped-2021/wiki/Using-the-BBB-on-Linux)
     * [Mac](https://github.com/Hyp-ed/hyped-2021/wiki/Using-the-BBB-on-Mac)
