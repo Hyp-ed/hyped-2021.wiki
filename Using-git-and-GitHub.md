@@ -217,7 +217,7 @@ More information can be found [here](https://github.com/erlang/otp/wiki/writing-
     $ git add my-code.txt 
     ```
 
-8. The file is now added to the changing area. You can now apply all your changes in a single commit by using `git commit`. Remember to write a good commit message. For example:
+8. The file is now added to the staging area. You can now apply all your changes in a single commit by using `git commit`. Remember to write a good commit message. For example:
 
     ```
     $ git status
