@@ -164,11 +164,11 @@ More information can be found [here](https://github.com/erlang/otp/wiki/writing-
 
 #### Branches & PRs
 
-1. Give meaningful branch names. Identifier of module/subsystem will be used followed by the purpose of the branch.
+1. Give meaningful branch names. Identifier of the specific module/subsystem will be used followed by the purpose of the branch.
     ```
     subsystem-purpose_of_branch
     ```
-2. Never work on develop. All changes *MUST* be pushed to a separate branch and then merged by opening a PR.
+2. *Never work on develop*. All changes *MUST* be pushed to a separate branch and then merged by opening a PR.
 3. PRs should never be merged without your PM's or the HoS's approval.
 
 ## 4 Walkthrough Examples
