@@ -17,7 +17,7 @@
 
 ## 1. Introduction
 
-In this article we will go through everything you need to know to contribute to the HYPED code base using git and GitHub.
+In this article we will go through everything you need to know to contribute to the HYPED code base using git and GitHub. While this is fundamentally aimed at complete beginners, you may still find some of the information presented useful.
 
 ### 1.1 What is a Version Control System (VCS)?
 
