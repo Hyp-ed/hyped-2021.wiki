@@ -251,3 +251,98 @@ More information can be found [here](https://github.com/erlang/otp/wiki/writing-
     ```
 
 Congratulations! You have successfully applied the very basics of git. You can check your online repository to confirm that your file has been added and your commit message is visible.
+
+### 4.2 Branches & PRs
+
+In this example, you will be learning how to create a new branch, how to switch branches and how to push that branch onto GitHub. You will also learn how to create a pull request and finally how to merge that branch with the “master” branch. You can use the previous repository you created.
+
+1. Since you are not the only one contributing to the git repositories of HYPED, you should always ensure you are including the most recent changes by running `git pull` before making any modifications. Of course, you need to make sure you are in the right folder, e.g. the `hyped-git-exercise` folder from 4.1. It should look something like this:
+
+    ```
+    $ git pull
+    Already up to date.
+    ```
+
+2. Branching is one of the most important features of git. It helps to keep the "master" branch in a stable state and keeps bugs to a minimum. By creating a branch you create your own version of the code base which you can modify as you see fit. You will start with all the files that are on the branch you are currently on.
+
+    Creating a branch is simple: Just run `git branch <name_of_branch>` as follows:
+
+    ```
+    $ git branch
+    * master
+    $ git branch sns-fake_imu
+    $ git branch
+    * master
+      sns-fake_imu
+    ```
+
+    As you can see, we have created a new branch called `sns-fake_imu` which contains all the files that are currently on `master`. 
+
+3. Before you start coding, you should switch to your new branch. This can be done by running `git checkout` as follows:
+
+    ```
+    $ git branch
+    * master
+      sns-fake_imu
+    $ git checkout sns-fake_imu
+    Switched to branch 'sns-fake_imu'
+    $ git branch
+      master
+    * sns-fake_imu
+    ```
+
+4. You can now make the changes you want without affecting the master branch. After making changes you should commit them as in 4.1.
+
+    ```
+    $ ls
+    my-code.txt  README.md
+    $ vim my-code-better.txt
+    $ ls
+    my-code-better.txt  my-code.txt  README.md
+    $ git status
+    On branch sns-fake_imu
+    Untracked files:
+    (use "git add <file>..." to include in what will be committed)
+            my-code-better.txt
+
+    nothing added to commit but untracked files present (use "git add" to track)
+    $ git add my-code-better.txt
+    $ git commit -m "SNS: Add better code"
+    [sns-fake_imu b6e76c9] SNS: Add better code
+    1 file changed, 1 insertion(+)
+    create mode 100644 my-code-better.txt
+    $ git status
+    On branch sns-fake_imu
+    nothing to commit, working tree clean
+    ```
+
+5. Now that you have committed your changes, you want to upload them from your machine to the HYPED repository. To do this, we use `git push`. However, since you are working on a new branch, you will have to tell git where to upload the changes to. We do this by using the `--set-upstream` flag like so:
+
+    ```
+    $ git push --set-upstream origin sns-fake_imu
+    Enumerating objects: 4, done.
+    Counting objects: 100% (4/4), done.
+    Delta compression using up to 8 threads
+    Compressing objects: 100% (2/2), done.
+    Writing objects: 100% (3/3), 316 bytes | 316.00 KiB/s, done.
+    Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+    remote: This repository moved. Please use the new location:
+    remote:   https://github.com/MiltFra/hyped-git-exercise.git
+    remote: 
+    remote: Create a pull request for 'sns-fake_imu' on GitHub by visiting:
+    remote:      https://github.com/MiltFra/hyped-git-exercise/pull/new/sns-fake_imu
+    remote: 
+    To https://github.com/miltfra/hyped-git-exercise
+    * [new branch]      sns-fake_imu -> sns-fake_imu
+    Branch 'sns-fake_imu' set up to track remote branch 'sns-fake_imu' from 'origin'.
+    ```
+
+6. Now, you will need to let everyone else now that you would like to include your changes in the main software by opening a PR. To do this, go to your repository, select the "Pull requests" tab, press the green "New" button and select your branch in the right drop down menu that says "compare". Now you can select "Create pull request".
+
+7. You should now give a short but descriptive title of what your changes are aiming to achieve and elaborate further in the section below. In particular, you should list all the individual changes you have made and why they are necessary. When you are done, create the PR by pressing the button in the bottom right corner.
+
+8. If you were working on the main HYPED repository, several checks whould now run and you would not be able to merge your code without at least two approvals. Since you are on your own repository however, you can go to the bottom of the page and select "Merge pull request" and delete the branch when you are done.
+
+9. Go back to the main page of your repository, make sure you have selected the master branch in the top left corner, and observe that the changes you made on your new branch are now incorporated into the main code base.
+
+Congratulations, you have successfully made a contribution by using a separate branch!
