@@ -14,6 +14,7 @@
     - [Best practices & rules](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub#32-best-practices--rules)
 4. [Walkthrough Examples](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub#4-walkthrough-examples)
     - [Commiting basic changes](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub#41-commiting-basic-changes)
+    - [Branches & PRs](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub#42-branches--prs)
 
 ## 1. Introduction
 
