@@ -12,7 +12,7 @@
     * [C++ Style Guide](https://hyp-ed.github.io/styleguide/)
     * [Using git & GitHub](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub)
   * Using the BBB
-    * [Linux](https://github.com/Hyp-ed/hyped-2021/wiki/Tech-BBB-Using-the-BBB-on-Linux)
+    * [Linux](https://github.com/Hyp-ed/hyped-2021/wiki/Using-the-BBB-on-Linux)
     * [Mac](https://github.com/Hyp-ed/hyped-2021/wiki/Using-the-BBB-on-Mac)
     * [Windows](https://github.com/Hyp-ed/hyped-2021/wiki/Using-the-BBB-on-Windows)
     * [Mac crosscompiler](https://github.com/Hyp-ed/hyped-2021/wiki/Using-the-Mac-crosscompiler-for-the-BBB)
