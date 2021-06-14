@@ -41,4 +41,4 @@ This guide is only for people using the macOSX systems.
 3. Install the app.
 4. Reboot.
 5. Run WSL and set (and remember) a password.
-5. Follow the Linux guide.
+5. Follow the [Linux guide](https://github.com/Hyp-ed/hyped-2021/wiki/CPP-Environment-Setup#linux--wsl).
