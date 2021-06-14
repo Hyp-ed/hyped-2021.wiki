@@ -10,6 +10,7 @@
 * Technical Guides
   * Contributing
     * [C++ Style Guide](https://hyp-ed.github.io/styleguide/)
+    * [C++ Environment Setup](https://github.com/Hyp-ed/hyped-2021/wiki/CPP-Environment-Setup)
     * [Using git & GitHub](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub)
   * Using the BBB
     * [Linux](https://github.com/Hyp-ed/hyped-2021/wiki/Using-the-BBB-on-Linux)
