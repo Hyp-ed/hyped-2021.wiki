@@ -31,6 +31,7 @@
   * State Machine
     * [High level design of Hyped software](https://github.com/Hyp-ed/hyped-2021/wiki/State-Machine)
   * Telemetry
+    * [Reading List](https://github.com/hyp-ed/hyped-2021/wiki/Reading-List-TLM)
     * [Adding new data points](https://github.com/Hyp-ed/hyped-2021/wiki/Adding-new-data-points)
   * Configuration
     * [Using the new simulation config system](https://github.com/Hyp-ed/hyped-2021/wiki/Using-the-new-simulation-config-system)
