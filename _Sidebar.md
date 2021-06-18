@@ -29,7 +29,9 @@
   * Sensors
     * [GpioManager: adding digital output devices](https://github.com/Hyp-ed/hyped-2021/wiki/GpioManager:-adding-digital-output-devices)
   * [State Machine](https://github.com/Hyp-ed/hyped-2021/wiki/State-Machine)
-    * [High level design of the State Machine subsystem](https://github.com/Hyp-ed/hyped-2021/wiki/State-Machine-High-Level)
+    * [High level design](https://github.com/Hyp-ed/hyped-2021/wiki/State-Machine-High-Level)
+    * [Implementation details](https://github.com/hyp-ed/hyped-2021/wiki/State-Machine-Implementation-Details)
+    * [Working with the source code](https://github.com/hyp-ed/hyped-2021/wiki/State-Machine-Usage)
   * Telemetry
     * [Reading List](https://github.com/hyp-ed/hyped-2021/wiki/Reading-List-TLM)
     * [Adding new data points](https://github.com/Hyp-ed/hyped-2021/wiki/Adding-new-data-points)
