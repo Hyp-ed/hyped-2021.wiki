@@ -12,13 +12,14 @@
     * [C++ Style Guide](https://hyp-ed.github.io/styleguide/)
     * [C++ Environment Setup](https://github.com/Hyp-ed/hyped-2021/wiki/CPP-Environment-Setup)
     * [Using git & GitHub](https://github.com/Hyp-ed/hyped-2021/wiki/Using-git-and-GitHub)
-  * Using the BBB
+  * BeagleBone Black (BBB)
     * [Linux](https://github.com/Hyp-ed/hyped-2021/wiki/Using-the-BBB-on-Linux)
     * [Mac](https://github.com/Hyp-ed/hyped-2021/wiki/Using-the-BBB-on-Mac)
     * [Windows](https://github.com/Hyp-ed/hyped-2021/wiki/Using-the-BBB-on-Windows)
     * [Mac crosscompiler](https://github.com/Hyp-ed/hyped-2021/wiki/Using-the-Mac-crosscompiler-for-the-BBB)
     * [Linux crosscompiler](https://github.com/Hyp-ed/hyped-2021/wiki/Linux-crosscompiler-for-the-BBB)
     * [HYPED OS for BBB](https://github.com/Hyp-ed/hyped-2021/wiki/HYPED-OS-for-beaglebone)
+    * [BBB Hardware](https://github.com/hyp-ed/hyped-2021/wiki/BeagleBone-Black-Hardware)
   * Testing
     * [Set Up and Running Test Suite](https://github.com/Hyp-ed/hyped-2021/wiki/Set-Up-and-Running)
     * [Unit Testing](https://github.com/Hyp-ed/hyped-2021/wiki/Unit-Testing)
@@ -35,6 +36,7 @@
   * Telemetry
     * [Reading List](https://github.com/hyp-ed/hyped-2021/wiki/Reading-List-TLM)
     * [Adding new data points](https://github.com/Hyp-ed/hyped-2021/wiki/Adding-new-data-points)
+    * [Using Telemetry and Rockets](https://github.com/hyp-ed/hyped-2021/wiki/Using-Telemetry-and-Rockets)
   * Configuration
     * [Using the new simulation config system](https://github.com/Hyp-ed/hyped-2021/wiki/Using-the-new-simulation-config-system)
   * [Travis Troubleshooting](https://github.com/Hyp-ed/hyped-2021/wiki/Travis-Troubleshooting)
